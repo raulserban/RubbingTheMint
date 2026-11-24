@@ -1,0 +1,560 @@
+[
+  {
+    "id": "E01",
+    "kind": "expresie",
+    "date": "2026-12-01",
+    "time": "08:00",
+    "title": "A freca menta",
+    "image": "expresii/01_rubbing_the_mint.jpg",
+    "caption": "„A freca menta” înseamnă să pierzi vremea cu ceva fără rost. 😄 Cui i-ai spune azi asta? Trimite-i postarea.\n\n#expresiiromanesti #limbaromana #umor #romania #rubbingthemint"
+  },
+  {
+    "id": "A01",
+    "kind": "amintire",
+    "date": "2026-12-01",
+    "time": "20:00",
+    "title": "Drapelul de la balcon",
+    "image": "amintiri/01_drapelul_de_la_balcon.jpg",
+    "caption": "La 1 Decembrie, tricolorul ieșea la balcon, iar parada rula la televizor. 🇷🇴 Voi ce făceați de Ziua Națională? La mulți ani, România!\n\n#amintiri #1decembrie #ziuanationala #romania #rubbingthemint"
+  },
+  {
+    "id": "E02",
+    "kind": "expresie",
+    "date": "2026-12-02",
+    "time": "08:00",
+    "title": "Mă doare-n cot",
+    "image": "expresii/02_it_hurts_me_in_the_elbow.jpg",
+    "caption": "Răspunsul perfect când nu-ți mai pasă de nimic: „mă doare-n cot”. Cine are nevoie să-l audă azi? Etichetează-l.\n\n#expresiiromanesti #romani #umorromanesc #vorbaromanului #rubbingthemint"
+  },
+  {
+    "id": "A02",
+    "kind": "amintire",
+    "date": "2026-12-02",
+    "time": "20:00",
+    "title": "Camera bună",
+    "image": "amintiri/02_camera_buna.jpg",
+    "caption": "Camera bună: unde nu avea voie să calce nimeni. Spune sincer, te-ai așezat vreodată pe canapea când nu era nimeni acasă? 🛋️\n\n#amintiri #nostalgie #anii90 #copilaria #rubbingthemint"
+  },
+  {
+    "id": "E03",
+    "kind": "expresie",
+    "date": "2026-12-03",
+    "time": "08:00",
+    "title": "Mi-a căzut fisa",
+    "image": "expresii/03_the_token_dropped.jpg",
+    "caption": "„Mi-a căzut fisa”: momentul în care, în sfârșit, pricepi. Spune sincer, la ce ți-a căzut fisa cel mai târziu?\n\n#expresiiromanesti #cuvinte #limbaromana #umor #rubbingthemint"
+  },
+  {
+    "id": "A03",
+    "kind": "amintire",
+    "date": "2026-12-03",
+    "time": "20:00",
+    "title": "Mama strigă de la geam",
+    "image": "amintiri/03_mama_striga_de_la_geam.jpg",
+    "caption": "„Hai la masă!” se auzea în tot cartierul. Cum te striga mama ta de la geam? Scrie în comentarii strigătul tău de acasă.\n\n#amintiri #nostalgie #copilaria #romania #rubbingthemint"
+  },
+  {
+    "id": "E04",
+    "kind": "expresie",
+    "date": "2026-12-04",
+    "time": "08:00",
+    "title": "Să-ți pui pofta-n cui",
+    "image": "expresii/04_appetite_on_the_nail.jpg",
+    "caption": "Dacă cineva îți spune „să-ți pui pofta-n cui”, înseamnă să uiți de asta. Care a fost ultima ta poftă pusă în cui?\n\n#expresiiromanesti #romania #romani #umorromanesc #rubbingthemint"
+  },
+  {
+    "id": "A04",
+    "kind": "amintire",
+    "date": "2026-12-04",
+    "time": "20:00",
+    "title": "Antena cu folie de aluminiu",
+    "image": "amintiri/04_antena_cu_folie.jpg",
+    "caption": "„Stai așa! Nu te mișca! Se vede!” Cine a ținut vreodată antena cu folie ca să se vadă imaginea? Trimite postarea familiei care a stat nemișcată. 📺\n\n#amintiri #nostalgie #anii90 #romani #rubbingthemint"
+  },
+  {
+    "id": "E05",
+    "kind": "expresie",
+    "date": "2026-12-05",
+    "time": "08:00",
+    "title": "A se face de râsul curcilor",
+    "image": "expresii/05_laughter_of_the_turkeys.jpg",
+    "caption": "Când te faci de râs în fața tuturor, te-ai făcut „de râsul curcilor”. 🦃 Care a fost cea mai mare gafă a ta? Povestește în comentarii.\n\n#expresiiromanesti #vorbaromanului #cuvinte #limbaromana #rubbingthemint"
+  },
+  {
+    "id": "A05",
+    "kind": "amintire",
+    "date": "2026-12-05",
+    "time": "20:00",
+    "title": "Cizmele la geam",
+    "image": "amintiri/05_cizmele_la_geam.jpg",
+    "caption": "În seara asta se pun cizmele la geam, pentru Moș Nicolae. 👢 Ce găseai tu dimineața în ele? Spune în comentarii.\n\n#amintiri #mosnicolae #nostalgie #copilaria #rubbingthemint"
+  },
+  {
+    "id": "E06",
+    "kind": "expresie",
+    "date": "2026-12-06",
+    "time": "08:00",
+    "title": "A avea muște pe căciulă",
+    "image": "expresii/06_flies_on_your_hat.jpg",
+    "caption": "Cine are „muște pe căciulă” știe el de ce. 🪰 Cunoști pe cineva care se tot uită în jur de parcă ar ascunde ceva?\n\n#expresiiromanesti #umor #romania #romani #rubbingthemint"
+  },
+  {
+    "id": "A06",
+    "kind": "amintire",
+    "date": "2026-12-06",
+    "time": "20:00",
+    "title": "Caseta de la radio",
+    "image": "amintiri/06_caseta_de_la_radio.jpg",
+    "caption": "Așteptai melodia cu degetul pe buton și te rugai să nu vorbească DJ-ul peste început. 📻 Ce melodie ai înregistrat prima dată de la radio?\n\n#amintiri #nostalgie #anii90 #muzica #rubbingthemint"
+  },
+  {
+    "id": "E07",
+    "kind": "expresie",
+    "date": "2026-12-07",
+    "time": "08:00",
+    "title": "A se uita ca mâța-n calendar",
+    "image": "expresii/07_cat_at_a_calendar.jpg",
+    "caption": "Te uiți „ca mâța-n calendar” când privești ceva fără să pricepi nimic. 🐱 La ce te-ai uitat tu așa ultima dată?\n\n#expresiiromanesti #umorromanesc #vorbaromanului #cuvinte #rubbingthemint"
+  },
+  {
+    "id": "A07",
+    "kind": "amintire",
+    "date": "2026-12-07",
+    "time": "20:00",
+    "title": "Guma cu mașini",
+    "image": "amintiri/07_guma_cu_masini.jpg",
+    "caption": "Guma era doar o scuză, adevărata comoară era poza cu mașina din ea. Care era mașina ta preferată? Trimite postarea prietenului cu care făceai schimb.\n\n#amintiri #nostalgie #anii90 #copilaria #rubbingthemint"
+  },
+  {
+    "id": "E08",
+    "kind": "expresie",
+    "date": "2026-12-08",
+    "time": "08:00",
+    "title": "A bate apa în piuă",
+    "image": "expresii/08_beating_water_in_a_mortar.jpg",
+    "caption": "Când muncești mult și nu iese nimic, „bați apa în piuă”. 😅 Trimite postarea unui coleg care știe despre ce vorbim.\n\n#expresiiromanesti #limbaromana #umor #romania #rubbingthemint"
+  },
+  {
+    "id": "A08",
+    "kind": "amintire",
+    "date": "2026-12-08",
+    "time": "20:00",
+    "title": "Pâine cu unt și zahăr",
+    "image": "amintiri/08_paine_cu_unt_si_zahar.jpg",
+    "caption": "Cea mai bună gustare din lume: pâine cu unt și zahăr, tăiată de bunica. 🍞 Cu ce o băgai, cu lapte sau cu ceai?\n\n#amintiri #nostalgie #copilaria #bunica #rubbingthemint"
+  },
+  {
+    "id": "E09",
+    "kind": "expresie",
+    "date": "2026-12-09",
+    "time": "08:00",
+    "title": "A face din țânțar armăsar",
+    "image": "expresii/09_stallion_out_of_a_mosquito.jpg",
+    "caption": "Cine face din țânțar armăsar? 🐴 Trimite postarea cuiva care exagerează de fiecare dată.\n\n#expresiiromanesti #romani #umorromanesc #vorbaromanului #rubbingthemint"
+  },
+  {
+    "id": "A09",
+    "kind": "amintire",
+    "date": "2026-12-09",
+    "time": "20:00",
+    "title": "Coada la lapte",
+    "image": "amintiri/09_coada_la_lapte.jpg",
+    "caption": "Te trezeai dimineața devreme, cu sticlele goale în plasă, ca să prinzi lapte. Cine mai ține minte? Trimite postarea părinților tăi.\n\n#amintiri #nostalgie #anii90 #romania #rubbingthemint"
+  },
+  {
+    "id": "E10",
+    "kind": "expresie",
+    "date": "2026-12-10",
+    "time": "08:00",
+    "title": "A-și lua inima în dinți",
+    "image": "expresii/10_heart_in_your_teeth.jpg",
+    "caption": "Uneori trebuie să-ți iei inima în dinți și să faci pasul. 💪 Care a fost ultimul lucru pentru care ți-ai luat inima în dinți?\n\n#expresiiromanesti #cuvinte #limbaromana #umor #rubbingthemint"
+  },
+  {
+    "id": "A10",
+    "kind": "amintire",
+    "date": "2026-12-10",
+    "time": "20:00",
+    "title": "Piața de duminică cu bunica",
+    "image": "amintiri/10_piata_de_duminica.jpg",
+    "caption": "Duminica dimineața însemna piață, cu plasa mare, mere și nuci. 🍎 Ce cumpărai tu cu bunica? Spune în comentarii.\n\n#amintiri #nostalgie #copilaria #bunica #rubbingthemint"
+  },
+  {
+    "id": "E11",
+    "kind": "expresie",
+    "date": "2026-12-11",
+    "time": "08:00",
+    "title": "A da cu oiștea-n gard",
+    "image": "expresii/11_hitting_the_fence.jpg",
+    "caption": "„A da cu oiștea-n gard” înseamnă să faci o gafă mare, fix lângă țintă. Ai dat vreodată cu oiștea-n gard? Povestește.\n\n#expresiiromanesti #romania #romani #umorromanesc #rubbingthemint"
+  },
+  {
+    "id": "A11",
+    "kind": "amintire",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "title": "Elasticul",
+    "image": "amintiri/11_elasticul.jpg",
+    "caption": "„Mai sus! Mai sus! Acum la subsuori!” Câte etaje reușeai tu la elastic? Trimite postarea prietenei cu care săreai.\n\n#amintiri #nostalgie #copilaria #jocuridecopii #rubbingthemint"
+  },
+  {
+    "id": "E12",
+    "kind": "expresie",
+    "date": "2026-12-12",
+    "time": "08:00",
+    "title": "A se uita ca vițelul la poarta nouă",
+    "image": "expresii/12_calf_at_a_new_gate.jpg",
+    "caption": "Privirea aia uimită și fără pic de înțelegere: „ca vițelul la poarta nouă”. 🐄 La ce te-ai uitat tu așa?\n\n#expresiiromanesti #vorbaromanului #cuvinte #limbaromana #rubbingthemint"
+  },
+  {
+    "id": "A12",
+    "kind": "amintire",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "title": "Șotronul",
+    "image": "amintiri/12_sotronul.jpg",
+    "caption": "Pe un picior, fără să calci linia! Câte pătrate ajungeai? Cine era campionul de șotron al curții tale?\n\n#amintiri #nostalgie #copilaria #jocuridecopii #rubbingthemint"
+  },
+  {
+    "id": "E13",
+    "kind": "expresie",
+    "date": "2026-12-13",
+    "time": "08:00",
+    "title": "A rămâne cu buzele umflate",
+    "image": "expresii/13_swollen_lips.jpg",
+    "caption": "Ai așteptat ceva bun și n-ai primit nimic? Atunci ai rămas „cu buzele umflate”. Povestește când ți s-a întâmplat.\n\n#expresiiromanesti #umor #romania #romani #rubbingthemint"
+  },
+  {
+    "id": "A13",
+    "kind": "amintire",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "title": "Telefonul cu disc",
+    "image": "amintiri/13_telefonul_cu_disc.jpg",
+    "caption": "Roteai cifră cu cifră și te rugai să nu greșești. 📞 Cine a fost primul „alo” după ce ai rotit discul?\n\n#amintiri #nostalgie #anii90 #romani #rubbingthemint"
+  },
+  {
+    "id": "E14",
+    "kind": "expresie",
+    "date": "2026-12-14",
+    "time": "08:00",
+    "title": "A-și da arama pe față",
+    "image": "expresii/14_copper_on_your_face.jpg",
+    "caption": "Până la urmă, oricine își dă arama pe față. Cunoști pe cineva căruia i s-a șters aurul de la un moment dat?\n\n#expresiiromanesti #umorromanesc #vorbaromanului #cuvinte #rubbingthemint"
+  },
+  {
+    "id": "A14",
+    "kind": "amintire",
+    "date": "2026-12-14",
+    "time": "20:00",
+    "title": "Cabina telefonică cu cartelă",
+    "image": "amintiri/14_cabina_telefonica_cu_cartela.jpg",
+    "caption": "Cartela cu câteva unități și coada din spate: fiecare convorbire trebuia să fie scurtă și bună. Pe cine sunai tu din cabină?\n\n#amintiri #nostalgie #anii90 #romania #rubbingthemint"
+  },
+  {
+    "id": "E15",
+    "kind": "expresie",
+    "date": "2026-12-15",
+    "time": "08:00",
+    "title": "A face pe cineva cu ou și cu oțet",
+    "image": "expresii/15_egg_and_vinegar.jpg",
+    "caption": "Când cineva te ceartă aspru, te-a făcut „cu ou și cu oțet”. 😅 Cine te-a făcut ultima dată așa?\n\n#expresiiromanesti #limbaromana #umor #romania #rubbingthemint"
+  },
+  {
+    "id": "A15",
+    "kind": "amintire",
+    "date": "2026-12-15",
+    "time": "20:00",
+    "title": "Desene animate seara la televizor",
+    "image": "amintiri/15_desene_animate_seara.jpg",
+    "caption": "O oră de desene animate seara era tot programul zilei. 📺 Care era desenul tău preferat? Spune-ne în comentarii.\n\n#amintiri #nostalgie #copilaria #desenanimate #rubbingthemint"
+  },
+  {
+    "id": "E16",
+    "kind": "expresie",
+    "date": "2026-12-16",
+    "time": "08:00",
+    "title": "A fi mână spartă",
+    "image": "expresii/16_a_broken_hand.jpg",
+    "caption": "„Mână spartă” e cel care cheltuie fără număr. 💸 Trimite postarea cuiva care are banii ca apa.\n\n#expresiiromanesti #romani #umorromanesc #vorbaromanului #rubbingthemint"
+  },
+  {
+    "id": "A16",
+    "kind": "amintire",
+    "date": "2026-12-16",
+    "time": "20:00",
+    "title": "Jocul cu butoane",
+    "image": "amintiri/16_jocul_cu_butoane.jpg",
+    "caption": "Un ecran pal, câteva butoane și blocuri care cad la nesfârșit. Ți-ai petrecut vreodată o după-amiază întreagă cu el? Trimite postarea celui cu care schimbai jocul.\n\n#amintiri #nostalgie #anii90 #tetris #rubbingthemint"
+  },
+  {
+    "id": "E17",
+    "kind": "expresie",
+    "date": "2026-12-17",
+    "time": "08:00",
+    "title": "Bun ca pâinea caldă",
+    "image": "expresii/17_good_as_warm_bread.jpg",
+    "caption": "„Bun ca pâinea caldă” e cel mai frumos compliment pentru un om bun la suflet. 🍞 Cui l-ai spune azi?\n\n#expresiiromanesti #cuvinte #limbaromana #umor #rubbingthemint"
+  },
+  {
+    "id": "A17",
+    "kind": "amintire",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "title": "Sala de jocuri",
+    "image": "amintiri/17_sala_de_jocuri.jpg",
+    "caption": "Un jeton cumpăra câteva minute de glorie, iar toată sala se aduna să vadă până unde ajungi. 🕹️ Câți jetoane ai dat tu?\n\n#amintiri #nostalgie #anii90 #jocuri #rubbingthemint"
+  },
+  {
+    "id": "E18",
+    "kind": "expresie",
+    "date": "2026-12-18",
+    "time": "08:00",
+    "title": "A da cu bâta-n baltă",
+    "image": "expresii/18_hitting_the_pond.jpg",
+    "caption": "„A da cu bâta-n baltă” înseamnă să faci o gafă care stropește pe toți din jur. Cine a dat ultima dată cu bâta-n baltă în grupul tău?\n\n#expresiiromanesti #romania #romani #umorromanesc #rubbingthemint"
+  },
+  {
+    "id": "A18",
+    "kind": "amintire",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "title": "Internet cafe",
+    "image": "amintiri/18_internet_cafe.jpg",
+    "caption": "O oră la computer, toată gașca la un monitor. 💻 Cum îți spuneai pe chat? Scrie-ne nickname-ul tău de atunci.\n\n#amintiri #nostalgie #anii2000 #internetcafe #rubbingthemint"
+  },
+  {
+    "id": "E19",
+    "kind": "expresie",
+    "date": "2026-12-19",
+    "time": "08:00",
+    "title": "Cine fuge de lup dă de urs",
+    "image": "expresii/19_wolf_and_bear.jpg",
+    "caption": "Cine fuge de lup dă de urs: scapi de o problemă și dai peste una mai mare. 🐻 Ți s-a întâmplat vreodată?\n\n#expresiiromanesti #proverbe #limbaromana #romania #rubbingthemint"
+  },
+  {
+    "id": "A19",
+    "kind": "amintire",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "title": "Cheia la gât",
+    "image": "amintiri/19_cheia_la_gat.jpg",
+    "caption": "Cea mai importantă comoară era o cheie pe un șnur. 🔑 Ai purtat-o și tu la gât? Trimite postarea unui prieten cu cheia la gât.\n\n#amintiri #nostalgie #anii90 #copilaria #rubbingthemint"
+  },
+  {
+    "id": "E20",
+    "kind": "expresie",
+    "date": "2026-12-20",
+    "time": "08:00",
+    "title": "Să moară capra vecinului",
+    "image": "expresii/20_neighbors_goat.jpg",
+    "caption": "Invidia, spusă pe românește: „să moară capra vecinului”. 🐐 Cunoști pe cineva care gândește așa?\n\n#expresiiromanesti #umor #romania #romani #rubbingthemint"
+  },
+  {
+    "id": "A20",
+    "kind": "amintire",
+    "date": "2026-12-20",
+    "time": "20:00",
+    "title": "Fotbal între blocuri",
+    "image": "amintiri/20_fotbal_intre_blocuri.jpg",
+    "caption": "Două rucsacuri drept porți, o minge uzată și o curte plină de rivali. ⚽ În ce curte ai jucat tu fotbal? Trimite postarea echipei tale.\n\n#amintiri #nostalgie #copilaria #fotbal #rubbingthemint"
+  },
+  {
+    "id": "E21",
+    "kind": "expresie",
+    "date": "2026-12-21",
+    "time": "08:00",
+    "title": "A pune batista pe țambal",
+    "image": "expresii/21_hanky_on_the_cimbalom.jpg",
+    "caption": "Când o discuție devine neplăcută, cineva pune „batista pe țambal”. Când ai pus tu batista pe țambal?\n\n#expresiiromanesti #umorromanesc #vorbaromanului #cuvinte #rubbingthemint"
+  },
+  {
+    "id": "A21",
+    "kind": "amintire",
+    "date": "2026-12-21",
+    "time": "20:00",
+    "title": "Cetatea din cărămizi",
+    "image": "amintiri/21_cetatea_din_caramizi.jpg",
+    "caption": "Un morman de cărămizi, o scândură drept steag și un gol drept poartă: cea mai bună cetate din cartier. Ce ai construit tu în copilărie?\n\n#amintiri #nostalgie #copilaria #jocuridecopii #rubbingthemint"
+  },
+  {
+    "id": "E22",
+    "kind": "expresie",
+    "date": "2026-12-22",
+    "time": "08:00",
+    "title": "A bate șaua să priceapă iapa",
+    "image": "expresii/22_beating_the_saddle.jpg",
+    "caption": "Cineva e certat, dar mesajul e pentru altcineva: „bați șaua să priceapă iapa”. Ai primit vreodată un mesaj așa? 🐴\n\n#expresiiromanesti #limbaromana #umor #romania #rubbingthemint"
+  },
+  {
+    "id": "A22",
+    "kind": "amintire",
+    "date": "2026-12-22",
+    "time": "20:00",
+    "title": "Fotograful de la școală",
+    "image": "amintiri/22_fotograful_de_la_scoala.jpg",
+    "caption": "O dată pe an venea fotograful la școală, iar toți primeam un zâmbet țeapăn și o fundă perfectă. 📸 Mai ai poza din clasa întâi?\n\n#amintiri #nostalgie #scoala #copilaria #rubbingthemint"
+  },
+  {
+    "id": "E23",
+    "kind": "expresie",
+    "date": "2026-12-23",
+    "time": "08:00",
+    "title": "Fă-te frate cu dracul până treci puntea",
+    "image": "expresii/23_brother_to_the_devil.jpg",
+    "caption": "Proverbul zilei: „fă-te frate cu dracul până treci puntea”. Ești de acord? Spune în comentarii.\n\n#expresiiromanesti #proverbe #limbaromana #romania #rubbingthemint"
+  },
+  {
+    "id": "A23",
+    "kind": "amintire",
+    "date": "2026-12-23",
+    "time": "20:00",
+    "title": "Prima zi de școală cu flori",
+    "image": "amintiri/23_prima_zi_de_scoala.jpg",
+    "caption": "Buchetul era mai mare decât tine. 💐 Ții minte prima ta zi de școală? Trimite postarea învățătoarei tale, dacă mai știi cine a fost.\n\n#amintiri #nostalgie #scoala #primazidescoala #rubbingthemint"
+  },
+  {
+    "id": "E24",
+    "kind": "expresie",
+    "date": "2026-12-24",
+    "time": "08:00",
+    "title": "A i se face părul măciucă",
+    "image": "expresii/24_hair_turned_into_a_club.jpg",
+    "caption": "Când te sperii atât de tare încât ți se face părul măciucă. 😱 Care a fost cea mai mare sperietură a ta?\n\n#expresiiromanesti #cuvinte #limbaromana #umor #rubbingthemint"
+  },
+  {
+    "id": "A24",
+    "kind": "amintire",
+    "date": "2026-12-24",
+    "time": "20:00",
+    "title": "Bradul cu globuri vechi",
+    "image": "amintiri/24_bradul_cu_globuri_vechi.jpg",
+    "caption": "Ajunul Crăciunului: aceleași globuri scoase din aceeași cutie veche, cu aceeași bucurie. 🎄 Care e globul tău preferat? Ajun fericit!\n\n#amintiri #craciun #ajunulcraciunului #nostalgie #rubbingthemint"
+  },
+  {
+    "id": "E25",
+    "kind": "expresie",
+    "date": "2026-12-25",
+    "time": "08:00",
+    "title": "Mintea românului cea de pe urmă",
+    "image": "expresii/25_wits_from_behind.jpg",
+    "caption": "„Mintea românului cea de pe urmă”: înțelepciunea vine după ce am greșit. Ți s-a întâmplat? Trimite postarea cuiva care știe sigur.\n\n#expresiiromanesti #proverbe #limbaromana #romania #rubbingthemint"
+  },
+  {
+    "id": "A25",
+    "kind": "amintire",
+    "date": "2026-12-25",
+    "time": "20:00",
+    "title": "Zacusca pe masa de Crăciun",
+    "image": "amintiri/25_zacusca_pe_masa_de_craciun.jpg",
+    "caption": "Borcanul din toamnă, desfăcut de sărbători. Crăciun fericit! 🎄 A cui zacuscă e cea mai bună? Spune în comentarii, dar cu respect pentru bunica ta.\n\n#amintiri #craciun #zacusca #nostalgie #rubbingthemint"
+  },
+  {
+    "id": "E26",
+    "kind": "expresie",
+    "date": "2026-12-26",
+    "time": "08:00",
+    "title": "A face umbră pământului",
+    "image": "expresii/26_shade_for_the_earth.jpg",
+    "caption": "Cine trăiește degeaba, fără să facă nimic, „face umbră pământului”. Cui i-ai trimite asta? 😄\n\n#expresiiromanesti #vorbaromanului #cuvinte #limbaromana #rubbingthemint"
+  },
+  {
+    "id": "A26",
+    "kind": "amintire",
+    "date": "2026-12-26",
+    "time": "20:00",
+    "title": "Bătutul covoarelor",
+    "image": "amintiri/26_batutul_covoarelor.jpg",
+    "caption": "Zăpadă proaspătă, covor curat: tot cartierul răsuna de bătăi. Mai ții minte tepărul, zăpada și bătătorul? Trimite postarea mamei.\n\n#amintiri #nostalgie #iarna #copilaria #rubbingthemint"
+  },
+  {
+    "id": "E27",
+    "kind": "expresie",
+    "date": "2026-12-27",
+    "time": "08:00",
+    "title": "A face ochi dulci",
+    "image": "expresii/27_sweet_eyes.jpg",
+    "caption": "„A face ochi dulci”: flirt românesc, cu ochii mari. 😍 Ai făcut vreodată ochi dulci cuiva? Spune sincer.\n\n#expresiiromanesti #umor #romania #romani #rubbingthemint"
+  },
+  {
+    "id": "A27",
+    "kind": "amintire",
+    "date": "2026-12-27",
+    "time": "20:00",
+    "title": "Discoteca din cartier",
+    "image": "amintiri/27_discoteca_din_cartier.jpg",
+    "caption": "Un glob cu oglinzi, două boxe și un DJ cu un teanc de casete: tot cartierul dansa. 🪩 Care era melodia care te scotea pe ring?\n\n#amintiri #nostalgie #anii90 #discoteca #rubbingthemint"
+  },
+  {
+    "id": "E28",
+    "kind": "expresie",
+    "date": "2026-12-28",
+    "time": "08:00",
+    "title": "A-i cădea cu tronc",
+    "image": "expresii/28_falling_with_a_trunk.jpg",
+    "caption": "Când te îndrăgostești la prima vedere, ți-a „căzut cu tronc”. ❤️ Povestește cum a fost.\n\n#expresiiromanesti #umorromanesc #vorbaromanului #cuvinte #rubbingthemint"
+  },
+  {
+    "id": "A28",
+    "kind": "amintire",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "title": "Plecarea la mare",
+    "image": "amintiri/28_plecarea_la_mare.jpg",
+    "caption": "Mașina încărcată până la plafon, înainte de zori, și toată familia pleca spre mare. ☀️ Cu ce mașină plecai tu? Povestește.\n\n#amintiri #nostalgie #marea #vacanta #rubbingthemint"
+  },
+  {
+    "id": "E29",
+    "kind": "expresie",
+    "date": "2026-12-29",
+    "time": "08:00",
+    "title": "A fi cu ochii în patru",
+    "image": "expresii/29_eyes_in_four.jpg",
+    "caption": "Cine e „cu ochii în patru” vede tot. 👀 Cine din familia ta e mereu cu ochii în patru?\n\n#expresiiromanesti #limbaromana #umor #romania #rubbingthemint"
+  },
+  {
+    "id": "A29",
+    "kind": "amintire",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "title": "Colonia de vară",
+    "image": "amintiri/29_colonia_de_vara.jpg",
+    "caption": "Seara la colonie însemna foc, chitară și cântecele pe care le știa toată lumea. 🔥 Ce cântec nu lipsea? Trimite postarea unui coleg de tabără.\n\n#amintiri #nostalgie #colonia #copilaria #rubbingthemint"
+  },
+  {
+    "id": "E30",
+    "kind": "expresie",
+    "date": "2026-12-30",
+    "time": "08:00",
+    "title": "A bate câmpii",
+    "image": "expresii/30_beating_the_fields.jpg",
+    "caption": "Când vorbești fără sens, „bați câmpii”. Cui i-ai spune azi „nu mai bate câmpii”? 😅\n\n#expresiiromanesti #romani #umorromanesc #vorbaromanului #rubbingthemint"
+  },
+  {
+    "id": "A30",
+    "kind": "amintire",
+    "date": "2026-12-30",
+    "time": "20:00",
+    "title": "Trenul de noapte cu cușetă",
+    "image": "amintiri/30_trenul_de_noapte.jpg",
+    "caption": "Ritmul roților, ceai în pahar cu suport și lumini de orașe care adorm pe geam. 🚂 Spune-ne încotro mergeai.\n\n#amintiri #nostalgie #trenul #calatorie #rubbingthemint"
+  },
+  {
+    "id": "E31",
+    "kind": "expresie",
+    "date": "2026-12-31",
+    "time": "08:00",
+    "title": "A sta ca nuca-n perete",
+    "image": "expresii/31_nut_in_the_wall.jpg",
+    "caption": "Te-ai simțit vreodată „ca nuca-n perete”, deplasat și de prisos? 🌰 Spune-ne unde, într-un comentariu.\n\n#expresiiromanesti #cuvinte #limbaromana #umor #rubbingthemint"
+  },
+  {
+    "id": "A31",
+    "kind": "amintire",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "title": "Revelionul la televizor",
+    "image": "amintiri/31_revelionul_la_televizor.jpg",
+    "caption": "Toată familia în fața televizorului, așteptând numărătoarea inversă și prima scânteie a noului an. 🎆 La mulți ani! Ce ți-ai dorit în seara asta?\n\n#amintiri #revelion #lamultiani #nostalgie #rubbingthemint"
+  }
+]

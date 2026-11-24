@@ -1,0 +1,52 @@
+name: Publish Rubbing the Mint
+
+on:
+  schedule:
+    # Posts are due at 08:00 (expresie) and 20:00 (amintire) Bucharest (set per item in
+    # schedule.json). GitHub may start cron runs late, so runs are spread over the day:
+    # a run that starts before an item is due finds nothing and stops; the first run after
+    # the due time posts it. An item may be late, never early.
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: "Post id to publish (e.g. E05 or A12). Empty = whatever is due now"
+        required: false
+        default: ""
+      dry_run:
+        description: "Test only (create container, do NOT publish)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-rubbing-the-mint
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish to Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841458980833281"
+          POST_ID: ${{ github.event.inputs.post_id }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
+        run: python3 publish.py
+
+      - name: Save posting log
+        run: |
+          if [ -n "$(git status --porcelain posted.json)" ]; then
+            git config user.name "Rubbing the Mint bot"
+            git config user.email "actions@github.com"
+            git add posted.json
+            git commit -m "Posted $(python3 -c 'import json;d=json.load(open("posted.json"));print(max(d,key=lambda k:d[k]["timestamp"]))')"
+            git pull --rebase
+            git push
+          fi
