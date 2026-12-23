@@ -17,6 +17,10 @@ on:
         description: "Story id to publish (e.g. S24). Empty = whatever story is due now"
         required: false
         default: ""
+      reel_id:
+        description: "Reel to publish (e.g. R03). Empty = whatever reel is due now"
+        required: false
+        default: ""
       dry_run:
         description: "Test only (create container, do NOT publish)"
         type: boolean
@@ -37,6 +41,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Publish to Instagram
+        if: ${{ !(github.event_name == 'workflow_dispatch' && github.event.inputs.reel_id != '' && github.event.inputs.post_id == '') }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841458980833281"
@@ -45,7 +50,7 @@ jobs:
         run: python3 publish.py
 
       - name: Publish story
-        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && github.event.inputs.post_id != '' && github.event.inputs.story_id == '') }}
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && (github.event.inputs.post_id != '' || github.event.inputs.reel_id != '') && github.event.inputs.story_id == '') }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841458980833281"
@@ -53,15 +58,25 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
         run: python3 publish_story.py
 
+      - name: Publish reel
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && (github.event.inputs.post_id != '' || github.event.inputs.story_id != '') && github.event.inputs.reel_id == '') }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841458980833281"
+          REEL_ID: ${{ github.event.inputs.reel_id }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
+        run: python3 publish_reel.py
+
       - name: Save posting log
         if: always()
         run: |
-          git add -N posted_stories.json 2>/dev/null || true
-          if [ -n "$(git status --porcelain posted.json posted_stories.json)" ]; then
+          git add -N posted_stories.json posted_reels.json 2>/dev/null || true
+          if [ -n "$(git status --porcelain posted.json posted_stories.json posted_reels.json)" ]; then
             git config user.name "Rubbing the Mint bot"
             git config user.email "actions@github.com"
             git add posted.json
             [ -f posted_stories.json ] && git add posted_stories.json
+            [ -f posted_reels.json ] && git add posted_reels.json
             git commit -m "Posting log $(date -u +%F\ %H:%M)"
             git pull --rebase
             git push
