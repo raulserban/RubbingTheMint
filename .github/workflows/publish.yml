@@ -13,6 +13,10 @@ on:
         description: "Post id to publish (e.g. E05 or A12). Empty = whatever is due now"
         required: false
         default: ""
+      story_id:
+        description: "Story id to publish (e.g. S24). Empty = whatever story is due now"
+        required: false
+        default: ""
       dry_run:
         description: "Test only (create container, do NOT publish)"
         type: boolean
@@ -40,13 +44,25 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
         run: python3 publish.py
 
+      - name: Publish story
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && github.event.inputs.post_id != '' && github.event.inputs.story_id == '') }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841458980833281"
+          STORY_ID: ${{ github.event.inputs.story_id }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
+        run: python3 publish_story.py
+
       - name: Save posting log
+        if: always()
         run: |
-          if [ -n "$(git status --porcelain posted.json)" ]; then
+          git add -N posted_stories.json 2>/dev/null || true
+          if [ -n "$(git status --porcelain posted.json posted_stories.json)" ]; then
             git config user.name "Rubbing the Mint bot"
             git config user.email "actions@github.com"
             git add posted.json
-            git commit -m "Posted $(python3 -c 'import json;d=json.load(open("posted.json"));print(max(d,key=lambda k:d[k]["timestamp"]))')"
+            [ -f posted_stories.json ] && git add posted_stories.json
+            git commit -m "Posting log $(date -u +%F\ %H:%M)"
             git pull --rebase
             git push
           fi

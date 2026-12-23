@@ -1,0 +1,74 @@
+[
+  {
+    "id": "S23",
+    "source": "A23",
+    "date": "2026-12-24",
+    "time": "08:00",
+    "title": "Prima zi de școală cu flori",
+    "image": "stories/A23.jpg"
+  },
+  {
+    "id": "S24",
+    "source": "A24",
+    "date": "2026-12-25",
+    "time": "08:00",
+    "title": "Bradul cu globuri vechi",
+    "image": "stories/A24.jpg"
+  },
+  {
+    "id": "S25",
+    "source": "A25",
+    "date": "2026-12-26",
+    "time": "08:00",
+    "title": "Zacusca pe masa de Crăciun",
+    "image": "stories/A25.jpg"
+  },
+  {
+    "id": "S26",
+    "source": "A26",
+    "date": "2026-12-27",
+    "time": "08:00",
+    "title": "Bătutul covoarelor",
+    "image": "stories/A26.jpg"
+  },
+  {
+    "id": "S27",
+    "source": "A27",
+    "date": "2026-12-28",
+    "time": "08:00",
+    "title": "Discoteca din cartier",
+    "image": "stories/A27.jpg"
+  },
+  {
+    "id": "S28",
+    "source": "A28",
+    "date": "2026-12-29",
+    "time": "08:00",
+    "title": "Plecarea la mare",
+    "image": "stories/A28.jpg"
+  },
+  {
+    "id": "S29",
+    "source": "A29",
+    "date": "2026-12-30",
+    "time": "08:00",
+    "title": "Colonia de vară",
+    "image": "stories/A29.jpg"
+  },
+  {
+    "id": "S30",
+    "source": "A30",
+    "date": "2026-12-31",
+    "time": "08:00",
+    "title": "Trenul de noapte cu cușetă",
+    "image": "stories/A30.jpg"
+  },
+  {
+    "id": "S31",
+    "source": "A31",
+    "date": "2027-01-01",
+    "time": "08:00",
+    "title": "Revelionul la televizor",
+    "image": "stories/A31.jpg"
+  }
+]
