@@ -70,5 +70,253 @@
     "time": "08:00",
     "title": "Revelionul la televizor",
     "image": "stories/A31.jpg"
+  },
+  {
+    "id": "S32",
+    "source": "A32",
+    "date": "2027-01-02",
+    "time": "08:00",
+    "title": "Sorcova",
+    "image": "stories/A32.jpg"
+  },
+  {
+    "id": "S33",
+    "source": "A33",
+    "date": "2027-01-03",
+    "time": "08:00",
+    "title": "Sarmale cu mămăligă",
+    "image": "stories/A33.jpg"
+  },
+  {
+    "id": "S34",
+    "source": "A34",
+    "date": "2027-01-04",
+    "time": "08:00",
+    "title": "Calendarul nou de pe perete",
+    "image": "stories/A34.jpg"
+  },
+  {
+    "id": "S35",
+    "source": "A35",
+    "date": "2027-01-05",
+    "time": "08:00",
+    "title": "Săniuța pe derdeluș",
+    "image": "stories/A35.jpg"
+  },
+  {
+    "id": "S36",
+    "source": "A36",
+    "date": "2027-01-06",
+    "time": "08:00",
+    "title": "Omul de zăpadă",
+    "image": "stories/A36.jpg"
+  },
+  {
+    "id": "S37",
+    "source": "A37",
+    "date": "2027-01-07",
+    "time": "08:00",
+    "title": "Aghiasma de Bobotează",
+    "image": "stories/A37.jpg"
+  },
+  {
+    "id": "S38",
+    "source": "A38",
+    "date": "2027-01-08",
+    "time": "08:00",
+    "title": "Ziua de nume",
+    "image": "stories/A38.jpg"
+  },
+  {
+    "id": "S39",
+    "source": "A39",
+    "date": "2027-01-09",
+    "time": "08:00",
+    "title": "Mănuși pe calorifer",
+    "image": "stories/A39.jpg"
+  },
+  {
+    "id": "S40",
+    "source": "A40",
+    "date": "2027-01-10",
+    "time": "08:00",
+    "title": "Ceaiul de tei",
+    "image": "stories/A40.jpg"
+  },
+  {
+    "id": "S41",
+    "source": "A41",
+    "date": "2027-01-11",
+    "time": "08:00",
+    "title": "Desene pe geamul aburit",
+    "image": "stories/A41.jpg"
+  },
+  {
+    "id": "S42",
+    "source": "A42",
+    "date": "2027-01-12",
+    "time": "08:00",
+    "title": "Soba de la bunici",
+    "image": "stories/A42.jpg"
+  },
+  {
+    "id": "S43",
+    "source": "A43",
+    "date": "2027-01-13",
+    "time": "08:00",
+    "title": "Lemnele pentru sobă",
+    "image": "stories/A43.jpg"
+  },
+  {
+    "id": "S44",
+    "source": "A44",
+    "date": "2027-01-14",
+    "time": "08:00",
+    "title": "Pană de curent",
+    "image": "stories/A44.jpg"
+  },
+  {
+    "id": "S45",
+    "source": "A45",
+    "date": "2027-01-15",
+    "time": "08:00",
+    "title": "Patinoarul de cartier",
+    "image": "stories/A45.jpg"
+  },
+  {
+    "id": "S46",
+    "source": "A46",
+    "date": "2027-01-16",
+    "time": "08:00",
+    "title": "Poezia lui Eminescu",
+    "image": "stories/A46.jpg"
+  },
+  {
+    "id": "S47",
+    "source": "A47",
+    "date": "2027-01-17",
+    "time": "08:00",
+    "title": "Șosete de la bunica",
+    "image": "stories/A47.jpg"
+  },
+  {
+    "id": "S48",
+    "source": "A48",
+    "date": "2027-01-18",
+    "time": "08:00",
+    "title": "Dacia pe ger",
+    "image": "stories/A48.jpg"
+  },
+  {
+    "id": "S49",
+    "source": "A49",
+    "date": "2027-01-19",
+    "time": "08:00",
+    "title": "Scara blocului",
+    "image": "stories/A49.jpg"
+  },
+  {
+    "id": "S50",
+    "source": "A50",
+    "date": "2027-01-20",
+    "time": "08:00",
+    "title": "Caseta video de închiriat",
+    "image": "stories/A50.jpg"
+  },
+  {
+    "id": "S51",
+    "source": "A51",
+    "date": "2027-01-21",
+    "time": "08:00",
+    "title": "Tamagotchi la școală",
+    "image": "stories/A51.jpg"
+  },
+  {
+    "id": "S52",
+    "source": "A52",
+    "date": "2027-01-22",
+    "time": "08:00",
+    "title": "Temele la veioză",
+    "image": "stories/A52.jpg"
+  },
+  {
+    "id": "S53",
+    "source": "A53",
+    "date": "2027-01-23",
+    "time": "08:00",
+    "title": "Salamul de biscuiți",
+    "image": "stories/A53.jpg"
+  },
+  {
+    "id": "S54",
+    "source": "A54",
+    "date": "2027-01-24",
+    "time": "08:00",
+    "title": "Mămăligă cu brânză",
+    "image": "stories/A54.jpg"
+  },
+  {
+    "id": "S55",
+    "source": "A55",
+    "date": "2027-01-25",
+    "time": "08:00",
+    "title": "Hora Unirii",
+    "image": "stories/A55.jpg"
+  },
+  {
+    "id": "S56",
+    "source": "A56",
+    "date": "2027-01-26",
+    "time": "08:00",
+    "title": "Bulgări de zăpadă",
+    "image": "stories/A56.jpg"
+  },
+  {
+    "id": "S57",
+    "source": "A57",
+    "date": "2027-01-27",
+    "time": "08:00",
+    "title": "Drumul spre școală",
+    "image": "stories/A57.jpg"
+  },
+  {
+    "id": "S58",
+    "source": "A58",
+    "date": "2027-01-28",
+    "time": "08:00",
+    "title": "Ziua mea acasă",
+    "image": "stories/A58.jpg"
+  },
+  {
+    "id": "S59",
+    "source": "A59",
+    "date": "2027-01-29",
+    "time": "08:00",
+    "title": "Chioșcul de la colț",
+    "image": "stories/A59.jpg"
+  },
+  {
+    "id": "S60",
+    "source": "A60",
+    "date": "2027-01-30",
+    "time": "08:00",
+    "title": "Carnetul de note",
+    "image": "stories/A60.jpg"
+  },
+  {
+    "id": "S61",
+    "source": "A61",
+    "date": "2027-01-31",
+    "time": "08:00",
+    "title": "Hainele de la talcioc",
+    "image": "stories/A61.jpg"
+  },
+  {
+    "id": "S62",
+    "source": "A62",
+    "date": "2027-02-01",
+    "time": "08:00",
+    "title": "Lecția de acordeon",
+    "image": "stories/A62.jpg"
   }
 ]
